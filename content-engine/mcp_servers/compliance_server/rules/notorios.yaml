@@ -1,0 +1,106 @@
+# Notorios Compliance Rules
+# AI Services Agency
+
+# Prohibited phrases - exact matches
+prohibited_phrases:
+  - "resultados garantizados"
+  - "100% automático"
+  - "sin esfuerzo alguno"
+  - "la IA lo hace todo"
+  - "elimina la necesidad de humanos"
+  - "perfecto en todos los casos"
+  - "infalible"
+  - "ganancias aseguradas"
+  - "éxito garantizado"
+  - "nunca falla"
+  - "reemplaza completamente"
+  - "sin intervención humana"
+  - "magia de la IA"
+  - "solución perfecta"
+  - "cero errores"
+
+# Phrase alternatives (prohibited -> safe replacement)
+phrase_alternatives:
+  "resultados garantizados": "resultados comprobados en casos similares"
+  "100% automático": "altamente automatizado con supervisión"
+  "sin esfuerzo": "con mínimo esfuerzo de tu parte"
+  "la IA lo hace todo": "la IA maneja la mayor parte del proceso"
+  "perfecto": "optimizado"
+  "infalible": "confiable"
+  "elimina": "reduce significativamente"
+  "garantizado": "esperado basado en resultados anteriores"
+  "nunca falla": "con alta tasa de éxito"
+
+# Prohibited patterns (regex)
+prohibited_patterns:
+  - pattern: "\\d+%\\s*(de\\s+)?(éxito|efectividad|garantía)"
+    description: "Porcentajes de éxito/garantía específicos"
+  - pattern: "(ganar|ahorrar)\\s+\\$?\\d+[kKmM]?"
+    description: "Promesas de ganancias/ahorros específicos"
+  - pattern: "(médic|legal|financier)[ao]s?\\s+(consej|asesor|diagnóstic)"
+    description: "Claims médicos/legales/financieros"
+  - pattern: "mejor\\s+que\\s+(cualquier|todo|la\\s+competencia)"
+    description: "Comparativas absolutas"
+  - pattern: "únic[ao]\\s+(solución|manera|forma)"
+    description: "Claims de exclusividad"
+
+# Pattern replacements
+pattern_replacements:
+  - pattern: "100%"
+    replacement: "hasta un 95%"
+  - pattern: "siempre"
+    replacement: "en la mayoría de casos"
+  - pattern: "nunca"
+    replacement: "raramente"
+  - pattern: "todo(s)?"
+    replacement: "la mayoría"
+
+# Prohibited claim types with context
+prohibited_claim_types:
+  - type: "medical"
+    triggers:
+      - "cura"
+      - "trata"
+      - "diagnóstico"
+      - "enfermedad"
+      - "síntomas"
+    suggestion: "Evitar cualquier claim relacionado con salud. Redirigir a profesionales."
+
+  - type: "legal"
+    triggers:
+      - "legal"
+      - "demanda"
+      - "contrato"
+      - "litigio"
+    suggestion: "No ofrecer asesoría legal. Recomendar consultar abogados."
+
+  - type: "financial_guarantee"
+    triggers:
+      - "ROI garantizado"
+      - "retorno asegurado"
+      - "inversión sin riesgo"
+    suggestion: "Usar 'ROI esperado' o 'resultados típicos' en lugar de garantías."
+
+  - type: "absolute"
+    triggers:
+      - "el mejor"
+      - "el único"
+      - "incomparable"
+      - "sin competencia"
+    suggestion: "Usar comparativos moderados: 'uno de los mejores', 'altamente competitivo'"
+
+# Tone violations
+tone_violations:
+  - "compra ya"
+  - "última oportunidad"
+  - "no te lo pierdas"
+  - "oferta que no volverá"
+  - "urgente"
+  - "antes de que sea tarde"
+
+# Required disclosures for certain topics
+required_disclosures:
+  - topic_triggers: ["caso de estudio", "cliente", "resultados"]
+    disclosure: "Los resultados pueden variar según el caso específico."
+  - topic_triggers: ["precio", "costo", "inversión"]
+    disclosure: "Consulta por cotización personalizada."

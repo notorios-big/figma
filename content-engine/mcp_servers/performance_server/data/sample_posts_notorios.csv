@@ -1,0 +1,21 @@
+post_id,post_type,pattern,hook,likes,comments,shares,saves,reach,engagement_rate,posted_at
+n001,carousel,myth_busting,"Todo lo que crees sobre IA está mal",1250,89,45,234,15000,0.108,2024-11-01
+n002,carousel,practical_tips,"5 prompts que nos ahorran 10 horas",980,67,32,189,12000,0.106,2024-11-03
+n003,carousel,contrarian,"Deja de automatizar todo",1100,112,56,267,14000,0.110,2024-11-05
+n004,carousel,behind_scenes,"Cómo usamos ChatGPT realmente",890,78,28,156,11000,0.105,2024-11-07
+n005,carousel,problem_solution,"Tu CRM no funciona? El problema no es el CRM",756,54,21,134,9500,0.102,2024-11-09
+n006,carousel,numbered_list,"7 errores matando tu automatización",1340,95,67,312,16000,0.113,2024-11-11
+n007,carousel,case_study,"De 40 a 4 horas: caso real",1050,82,41,245,13000,0.109,2024-11-13
+n008,carousel,myth_busting,"La IA no reemplazará tu trabajo",920,71,33,178,11500,0.104,2024-11-15
+n009,carousel,practical_tips,"El único prompt que necesitas",1180,88,52,289,14500,0.111,2024-11-17
+n010,carousel,contrarian,"Por qué NO deberías usar IA para todo",1420,134,78,356,17000,0.117,2024-11-19
+n011,carousel,tutorial,"Automatiza tu primer proceso en 1 hora",780,62,24,167,10000,0.103,2024-11-21
+n012,carousel,comparison,"GPT-4 vs Claude: cuál usar y cuándo",1560,156,89,423,18500,0.120,2024-11-23
+n013,carousel,myth_busting,"El mito del 'automático y sin esfuerzo'",890,73,31,156,11000,0.105,2024-11-25
+n014,carousel,practical_tips,"3 herramientas que usamos a diario",720,48,19,123,9000,0.101,2024-11-27
+n015,carousel,behind_scenes,"Nuestro stack de IA (sin secretos)",1020,79,38,198,12500,0.107,2024-11-29
+n016,carousel,numbered_list,"5 señales de que necesitas automatizar",845,61,27,145,10500,0.103,2024-12-01
+n017,carousel,problem_solution,"Por qué tus chatbots fallan",1150,92,48,267,14000,0.111,2024-12-03
+n018,carousel,contrarian,"Menos herramientas = mejores resultados",980,85,42,212,12000,0.110,2024-12-05
+n019,carousel,case_study,"ROI de 300% en 3 meses: cómo lo hicimos",1380,118,71,345,16500,0.116,2024-12-07
+n020,carousel,practical_tips,"El framework para evaluar herramientas IA",890,67,29,178,11000,0.106,2024-12-09

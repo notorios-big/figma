@@ -1,0 +1,118 @@
+# Le Juste Brand Configuration
+# Perfumes / E-commerce
+
+name: Le Juste
+tagline: "Tu esencia, tu firma"
+
+summary: |
+  Le Juste es una marca de perfumes que combina fragancias de alta calidad
+  con una experiencia de compra premium. Nos enfocamos en ayudar a nuestros
+  clientes a encontrar su firma olfativa perfecta.
+
+voice: |
+  Sofisticado pero accesible. Educamos sobre perfumería sin ser elitistas.
+  Combinamos conocimiento experto con un tono cálido y personal.
+  Hablamos de experiencias sensoriales, no solo de productos.
+
+tone_attributes:
+  - Sofisticado
+  - Educativo
+  - Cálido
+  - Sensorial
+  - Personal
+
+taboos:
+  - Lenguaje demasiado técnico sin explicación
+  - Comparaciones directas con marcas de lujo
+  - Promesas sobre efectos en otras personas
+  - Tono arrogante o exclusivista
+  - Desprecio a otras opciones de precio
+
+claims_prohibited:
+  - "Te hará irresistible"
+  - "Garantiza atracción"
+  - Claims de salud ("libre de X te hace más sano")
+  - "El mejor perfume del mundo"
+  - "Idéntico a [marca de lujo]"
+  - Claims médicos o dermatológicos no verificados
+  - "Duración garantizada de X horas"
+  - "Todos lo amarán"
+
+value_propositions:
+  - Fragancias de nicho a precios accesibles
+  - Asesoría personalizada para encontrar tu esencia
+  - Ingredientes de calidad con transparencia
+  - Experiencia de unboxing premium
+  - Comunidad de amantes de la perfumería
+
+ctas:
+  - "Descubre tu fragancia ideal - link en bio"
+  - "Guarda para tu próxima compra"
+  - "Comenta tu nota favorita"
+  - "Visita nuestra tienda"
+  - "Suscríbete para ofertas exclusivas"
+
+key_messages:
+  - Un perfume es una extensión de tu personalidad
+  - No existe el perfume "perfecto" universal
+  - La calidad importa más que el precio o la marca
+  - Tu nariz sabe lo que te gusta
+  - Experimentar es parte del viaje
+
+carousel_style:
+  format: "educational + lifestyle"
+  slides_typical: 5-8
+  hook_style: "curiosity or personal connection"
+  visual_style: "elegant, warm tones, lifestyle imagery"
+  text_density: "low-medium - evocative, sensorial"
+
+  slide_structure:
+    - slide_1: "Hook - question or relatable statement"
+    - slide_2_to_n: "Content - tips, education, or storytelling"
+    - slide_final: "CTA + product mention if relevant"
+
+  design_notes:
+    - Warm, inviting color palette
+    - High-quality product photography
+    - Lifestyle context when possible
+    - Elegant typography
+    - Subtle, sophisticated aesthetics
+
+examples:
+  - topic: "Choosing a signature scent"
+    hook: "Por qué tu perfume no debería gustarle a todos"
+    slides:
+      - headline: "Tu firma olfativa es personal"
+        body: "Debería resonar contigo, no con el mundo entero"
+      - headline: "Confía en tu primera impresión"
+        body: "Si no te enamora en 30 segundos, no es para ti"
+
+  - topic: "Fragrance layering"
+    hook: "El secreto que los perfumistas no comparten"
+    slides:
+      - headline: "Layering: el arte de combinar"
+        body: "Dos fragancias pueden crear algo único"
+      - headline: "Regla básica: menos es más"
+        body: "Empieza con dos notas complementarias"
+
+  - topic: "Seasonal scents"
+    hook: "Sigues usando el mismo perfume todo el año?"
+    slides:
+      - headline: "Tu piel cambia con el clima"
+        body: "Y cómo percibe las fragancias también"
+      - headline: "Verano: frescura y ligereza"
+        body: "Notas cítricas y acuáticas brillan más"
+
+hashtags_primary:
+  - "#perfumes"
+  - "#fragancias"
+  - "#perfumeria"
+  - "#scentoftheday"
+
+hashtags_secondary:
+  - "#lifestyle"
+  - "#lujo"
+  - "#belleza"
+  - "#skincare"
+  - "#selfcare"
+  - "#regalo"

@@ -1,0 +1,20 @@
+{
+  "name": "Carousel Generator",
+  "id": "carousel-generator-plugin",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "ui": "dist/ui.html",
+  "capabilities": [],
+  "enableProposedApi": false,
+  "editorType": ["figma", "figjam"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "127.0.0.1",
+      "localhost"
+    ]
+  },
+  "permissions": [
+    "currentuser"
+  ]
+}

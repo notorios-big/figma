@@ -1,0 +1,81 @@
+{
+  "id": "sample-spec-001",
+  "version": "1.0.0",
+  "created_at": "2024-12-01T10:00:00Z",
+  "brand": "notorios",
+  "editor": "auto",
+  "topic": "Por qué la automatización falla en el 80% de empresas",
+  "goal": "viral",
+  "slides": [
+    {
+      "index": 0,
+      "headline": "80% de automatizaciones fallan",
+      "body": "Y no es por la tecnología. Es por cómo se implementan.",
+      "note": "Hook slide - usar colores llamativos"
+    },
+    {
+      "index": 1,
+      "headline": "Error #1: Automatizar sin entender",
+      "body": "Si no mapeas tu proceso actual, estás automatizando el caos.",
+      "note": "Icono de mapa o diagrama"
+    },
+    {
+      "index": 2,
+      "headline": "Error #2: Empezar demasiado grande",
+      "body": "Un proceso bien automatizado vale más que 10 a medias.",
+      "note": "Mostrar escala pequeña -> grande"
+    },
+    {
+      "index": 3,
+      "headline": "Error #3: No medir el antes",
+      "body": "Sin métricas iniciales, nunca sabrás si funcionó.",
+      "note": "Iconos de métricas/gráficos"
+    },
+    {
+      "index": 4,
+      "headline": "Error #4: Olvidar al equipo",
+      "body": "La mejor automatización falla si nadie la usa.",
+      "note": "Mostrar personas/equipo"
+    },
+    {
+      "index": 5,
+      "headline": "Error #5: No iterar",
+      "body": "La primera versión nunca es la final. Planea mejorar.",
+      "note": "Ciclo de iteración"
+    },
+    {
+      "index": 6,
+      "headline": "La solución: empezar pequeño",
+      "body": "1 proceso, bien medido, con el equipo involucrado. Después escalar.",
+      "note": "Slide de cierre - CTA visual"
+    }
+  ],
+  "caption": "80% de proyectos de automatización fallan. Y no es por la tecnología.\n\nDespués de implementar +50 automatizaciones, estos son los 5 errores que veo repetirse:\n\n1️⃣ Automatizar sin entender el proceso actual\n2️⃣ Querer automatizar todo de una vez\n3️⃣ No tener métricas del \"antes\"\n4️⃣ No involucrar al equipo desde el inicio\n5️⃣ No planear iteraciones\n\nLa automatización exitosa empieza pequeña, se mide, y escala.\n\n¿Cuál de estos errores has visto (o cometido)? 👇",
+  "cta": "Guarda este post para tu próximo proyecto de automatización",
+  "hashtags": [
+    "#automatizacion",
+    "#productividad",
+    "#tecnologia",
+    "#transformaciondigital",
+    "#pymes",
+    "#emprendimiento",
+    "#negocios",
+    "#eficiencia"
+  ],
+  "template": {
+    "page_name": "TEMPLATES",
+    "template_node_name": "SlideTemplate",
+    "bindings": {
+      "headline_node_name": "txt_headline",
+      "body_node_name": "txt_body",
+      "image_node_name": "img_main",
+      "slide_root_name": "slide"
+    }
+  },
+  "render": {
+    "width": 1080,
+    "height": 1350,
+    "safe_margin": 96,
+    "slides_per_carousel": 10
+  }
+}

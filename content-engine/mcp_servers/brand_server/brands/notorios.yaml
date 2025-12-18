@@ -1,0 +1,110 @@
+# Notorios Brand Configuration
+# AI Services Agency
+
+name: Notorios
+tagline: "AI que transforma negocios"
+
+summary: |
+  Notorios es una agencia especializada en servicios de inteligencia artificial
+  para empresas. Ofrecemos soluciones de automatización, análisis de datos,
+  y desarrollo de agentes AI personalizados.
+
+voice: |
+  Profesional pero accesible. Usamos un tono directo y sin rodeos.
+  Evitamos el hype vacío y los buzzwords sin sustancia.
+  Nos enfocamos en resultados medibles y casos reales.
+  Somos expertos, no vendedores de humo.
+
+tone_attributes:
+  - Directo
+  - Profesional
+  - Informativo
+  - Ligeramente provocador
+  - Basado en evidencia
+
+taboos:
+  - Hype sin sustancia
+  - Promesas de "automatizar todo"
+  - Clickbait vacío
+  - Tecnicismos innecesarios
+  - Comparaciones despectivas con competidores
+
+claims_prohibited:
+  - "Resultados garantizados"
+  - "100% automático"
+  - "Sin esfuerzo"
+  - "La IA lo hace todo"
+  - "Elimina la necesidad de humanos"
+  - "Perfecto" / "infalible"
+  - Claims médicos o legales
+  - "Ganancias aseguradas"
+
+value_propositions:
+  - Automatización inteligente que libera tiempo
+  - Análisis de datos para decisiones informadas
+  - Agentes AI que complementan equipos humanos
+  - Implementaciones prácticas, no teoría
+  - ROI medible en proyectos
+
+ctas:
+  - "Agenda una llamada de diagnóstico"
+  - "Descarga nuestra guía gratuita"
+  - "Link en bio para más info"
+  - "Comenta tu mayor reto con AI"
+  - "Guarda este post para después"
+
+key_messages:
+  - La IA es una herramienta, no magia
+  - Los mejores resultados vienen de combinar AI + humanos
+  - Implementar bien es más importante que implementar rápido
+  - No toda automatización vale la pena
+  - El ROI debe ser medible
+
+carousel_style:
+  format: "educational"
+  slides_typical: 7-10
+  hook_style: "contrarian or curiosity"
+  visual_style: "clean, minimal, dark mode optional"
+  text_density: "medium - punchy headlines, explanatory body"
+
+  slide_structure:
+    - slide_1: "Hook - provocative or curiosity-driven"
+    - slide_2_to_n: "Content - one idea per slide"
+    - slide_final: "CTA + summary"
+
+  design_notes:
+    - Use bold headlines
+    - Body text should be scannable
+    - Include data/numbers when possible
+    - Avoid stock imagery
+    - Icons > photos when possible
+
+examples:
+  - topic: "AI myths"
+    hook: "Todo lo que crees sobre IA está mal"
+    slides:
+      - headline: "Mito #1: La IA reemplazará tu trabajo"
+        body: "La realidad: la IA cambiará cómo trabajas, no si trabajas"
+      - headline: "Mito #2: Necesitas millones para usar IA"
+        body: "Hay herramientas desde $20/mes que transforman procesos"
+
+  - topic: "Automation ROI"
+    hook: "Gastaste en automatización y no viste resultados?"
+    slides:
+      - headline: "El problema no es la herramienta"
+        body: "Es elegir qué automatizar"
+      - headline: "Paso 1: Mapea tu proceso actual"
+        body: "No puedes automatizar lo que no entiendes"
+
+hashtags_primary:
+  - "#inteligenciaartificial"
+  - "#automatizacion"
+  - "#aiparagente"
+  - "#transformaciondigital"
+
+hashtags_secondary:
+  - "#productividad"
+  - "#tecnologia"
+  - "#negocios"
+  - "#emprendimiento"
+  - "#marketingdigital"

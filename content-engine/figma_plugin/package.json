@@ -1,0 +1,32 @@
+{
+  "name": "figma-carousel-generator",
+  "version": "1.0.0",
+  "description": "Generate Instagram carousels from CarouselSpec in Figma",
+  "main": "dist/code.js",
+  "scripts": {
+    "build": "npm run build:ui && npm run build:code",
+    "build:ui": "vite build --config vite.config.ui.ts",
+    "build:code": "esbuild src/code.ts --bundle --outfile=dist/code.js --target=es2020 --format=iife",
+    "watch": "concurrently \"npm run watch:ui\" \"npm run watch:code\"",
+    "watch:ui": "vite build --config vite.config.ui.ts --watch",
+    "watch:code": "esbuild src/code.ts --bundle --outfile=dist/code.js --target=es2020 --format=iife --watch",
+    "dev": "npm run watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.98.0",
+    "@types/node": "^20.10.0",
+    "concurrently": "^8.2.2",
+    "esbuild": "^0.19.8",
+    "typescript": "^5.3.2",
+    "vite": "^5.0.4"
+  },
+  "keywords": [
+    "figma",
+    "plugin",
+    "carousel",
+    "instagram"
+  ],
+  "author": "",
+  "license": "MIT"
+}

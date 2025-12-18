@@ -1,0 +1,21 @@
+post_id,post_type,pattern,hook,likes,comments,shares,saves,reach,engagement_rate,posted_at
+lj001,carousel,scent_psychology,"Tu perfume dice más de lo que crees",1450,112,67,345,16000,0.123,2024-11-01
+lj002,carousel,seasonal_guide,"Fragancias perfectas para otoño",980,78,34,234,11500,0.115,2024-11-03
+lj003,carousel,personal_insight,"Por qué tu perfume no debería gustarle a todos",1680,156,89,456,18000,0.132,2024-11-05
+lj004,carousel,tips_layering,"El arte del layering explicado",890,67,28,189,10500,0.112,2024-11-07
+lj005,carousel,occasion_guide,"La fragancia perfecta para cada momento",1120,89,45,278,13000,0.118,2024-11-09
+lj006,carousel,education,"Notas de salida vs fondo: la diferencia",756,54,21,156,9000,0.110,2024-11-11
+lj007,carousel,personal_story,"Cómo encontré mi firma olfativa",1340,134,72,389,15500,0.125,2024-11-13
+lj008,carousel,myth_busting,"Mitos sobre perfumes que debes olvidar",920,78,38,212,11000,0.113,2024-11-15
+lj009,carousel,gift_guide,"Cómo regalar perfume sin equivocarte",1050,82,41,267,12500,0.115,2024-11-17
+lj010,carousel,scent_psychology,"La ciencia detrás de la atracción olfativa",1520,145,78,412,17000,0.127,2024-11-19
+lj011,carousel,tips_application,"Dónde aplicar perfume para que dure más",890,71,32,198,10500,0.113,2024-11-21
+lj012,carousel,seasonal_guide,"Transición de fragancias: otoño a invierno",780,56,24,167,9500,0.108,2024-11-23
+lj013,carousel,education,"Familias olfativas: guía completa",1180,95,52,312,14000,0.117,2024-11-25
+lj014,carousel,personal_insight,"Si cambias de perfume según el día...",1350,128,67,378,15000,0.128,2024-11-27
+lj015,carousel,occasion_guide,"Fragancias para primera cita",1240,112,56,334,14500,0.120,2024-11-29
+lj016,carousel,tips_collection,"Cómo armar tu colección perfecta",920,73,31,223,11000,0.113,2024-12-01
+lj017,carousel,education,"Concentración: EDT vs EDP vs Parfum",845,62,27,189,10000,0.112,2024-12-03
+lj018,carousel,scent_psychology,"Por qué ciertos olores traen recuerdos",1450,134,71,389,16500,0.124,2024-12-05
+lj019,carousel,gift_guide,"Perfumes para cada personalidad",1120,89,45,267,13000,0.117,2024-12-07
+lj020,carousel,tips_longevity,"Hacks para que tu fragancia dure todo el día",980,78,38,234,11500,0.115,2024-12-09

@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carousel Generator</title>
+  <style>
+    :root {
+      --bg-primary: #1e1e1e;
+      --bg-secondary: #2d2d2d;
+      --bg-tertiary: #3d3d3d;
+      --text-primary: #ffffff;
+      --text-secondary: #b3b3b3;
+      --accent: #18a0fb;
+      --accent-hover: #0d8ce0;
+      --error: #f24822;
+      --success: #1bc47d;
+      --warning: #ffbe0b;
+      --border: #404040;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      font-size: 12px;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      padding: 16px;
+      min-height: 100vh;
+    }
+
+    h1 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h1::before {
+      content: "🎠";
+    }
+
+    .section {
+      background: var(--bg-secondary);
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    label {
+      display: block;
+      font-size: 11px;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+
+    select, input, textarea {
+      width: 100%;
+      padding: 8px 12px;
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--text-primary);
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+
+    select:focus, input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+      font-family: monospace;
+      font-size: 11px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-primary:disabled {
+      background: var(--bg-tertiary);
+      color: var(--text-secondary);
+      cursor: not-allowed;
+    }
+
+    .btn-secondary {
+      background: var(--bg-tertiary);
+      color: var(--text-primary);
+      margin-top: 8px;
+    }
+
+    .btn-secondary:hover {
+      background: var(--border);
+    }
+
+    .tabs {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 12px;
+    }
+
+    .tab {
+      flex: 1;
+      padding: 8px;
+      background: var(--bg-tertiary);
+      border: none;
+      border-radius: 4px;
+      color: var(--text-secondary);
+      font-size: 11px;
+      cursor: pointer;
+    }
+
+    .tab.active {
+      background: var(--accent);
+      color: white;
+    }
+
+    .tab-content {
+      display: none;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    .status {
+      padding: 8px 12px;
+      border-radius: 4px;
+      font-size: 11px;
+      margin-bottom: 12px;
+    }
+
+    .status.info {
+      background: rgba(24, 160, 251, 0.1);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+    }
+
+    .status.success {
+      background: rgba(27, 196, 125, 0.1);
+      border: 1px solid var(--success);
+      color: var(--success);
+    }
+
+    .status.error {
+      background: rgba(242, 72, 34, 0.1);
+      border: 1px solid var(--error);
+      color: var(--error);
+    }
+
+    .status.warning {
+      background: rgba(255, 190, 11, 0.1);
+      border: 1px solid var(--warning);
+      color: var(--warning);
+    }
+
+    .log {
+      background: var(--bg-tertiary);
+      border-radius: 4px;
+      padding: 8px;
+      max-height: 150px;
+      overflow-y: auto;
+      font-family: monospace;
+      font-size: 10px;
+      color: var(--text-secondary);
+    }
+
+    .log-entry {
+      padding: 2px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .log-entry:last-child {
+      border-bottom: none;
+    }
+
+    .log-entry.error {
+      color: var(--error);
+    }
+
+    .log-entry.warning {
+      color: var(--warning);
+    }
+
+    .preview {
+      background: var(--bg-tertiary);
+      border-radius: 4px;
+      padding: 8px;
+      margin-bottom: 8px;
+    }
+
+    .preview-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 4px 0;
+      font-size: 11px;
+    }
+
+    .preview-label {
+      color: var(--text-secondary);
+    }
+
+    .preview-value {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .progress-bar {
+      height: 4px;
+      background: var(--bg-tertiary);
+      border-radius: 2px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--accent);
+      transition: width 0.3s;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .editor-badge {
+      font-size: 10px;
+      padding: 2px 6px;
+      background: var(--bg-tertiary);
+      border-radius: 4px;
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+<body>
+  <h1>Carousel Generator <span id="editor-badge" class="editor-badge">Design</span></h1>
+
+  <div id="status-container"></div>
+
+  <div class="section">
+    <div class="section-title">Mode</div>
+    <div class="tabs">
+      <button class="tab active" data-tab="connect">Connect to Server</button>
+      <button class="tab" data-tab="paste">Paste JSON</button>
+    </div>
+
+    <!-- Connect Tab -->
+    <div id="tab-connect" class="tab-content active">
+      <label for="brand-select">Brand</label>
+      <select id="brand-select">
+        <option value="notorios">Notorios</option>
+        <option value="lejuste">Le Juste</option>
+      </select>
+
+      <label for="server-url">Server URL</label>
+      <input type="text" id="server-url" value="http://127.0.0.1:7337/spec/latest" placeholder="http://127.0.0.1:7337/spec/latest">
+
+      <button id="btn-fetch" class="btn-primary">Fetch Latest Spec</button>
+    </div>
+
+    <!-- Paste Tab -->
+    <div id="tab-paste" class="tab-content">
+      <label for="json-input">CarouselSpec JSON</label>
+      <textarea id="json-input" placeholder='Paste your CarouselSpec JSON here...'></textarea>
+
+      <button id="btn-parse" class="btn-primary">Parse JSON</button>
+    </div>
+  </div>
+
+  <!-- Preview Section (hidden initially) -->
+  <div id="preview-section" class="section hidden">
+    <div class="section-title">Spec Preview</div>
+    <div id="spec-preview" class="preview">
+      <div class="preview-item">
+        <span class="preview-label">Brand:</span>
+        <span id="preview-brand" class="preview-value">-</span>
+      </div>
+      <div class="preview-item">
+        <span class="preview-label">Topic:</span>
+        <span id="preview-topic" class="preview-value">-</span>
+      </div>
+      <div class="preview-item">
+        <span class="preview-label">Slides:</span>
+        <span id="preview-slides" class="preview-value">-</span>
+      </div>
+      <div class="preview-item">
+        <span class="preview-label">Goal:</span>
+        <span id="preview-goal" class="preview-value">-</span>
+      </div>
+    </div>
+
+    <button id="btn-generate" class="btn-primary">Generate Carousel</button>
+  </div>
+
+  <!-- Progress Section (hidden initially) -->
+  <div id="progress-section" class="section hidden">
+    <div class="section-title">Progress</div>
+    <div class="progress-bar">
+      <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+    </div>
+    <div id="progress-text" style="font-size: 11px; color: var(--text-secondary);">Preparing...</div>
+  </div>
+
+  <!-- Log Section -->
+  <div class="section">
+    <div class="section-title">Log</div>
+    <div id="log" class="log">
+      <div class="log-entry">Plugin ready. Select a mode to begin.</div>
+    </div>
+  </div>
+
+  <button id="btn-cancel" class="btn-secondary">Close Plugin</button>
+
+  <script>
+    // State
+    let currentSpec = null;
+    let activeTab = 'connect';
+
+    // DOM elements
+    const statusContainer = document.getElementById('status-container');
+    const previewSection = document.getElementById('preview-section');
+    const progressSection = document.getElementById('progress-section');
+    const logContainer = document.getElementById('log');
+    const editorBadge = document.getElementById('editor-badge');
+
+    // Tab switching
+    document.querySelectorAll('.tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        const tabName = tab.dataset.tab;
+        activeTab = tabName;
+
+        // Update tab styles
+        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        // Update content visibility
+        document.querySelectorAll('.tab-content').forEach(content => {
+          content.classList.remove('active');
+        });
+        document.getElementById(`tab-${tabName}`).classList.add('active');
+      });
+    });
+
+    // Fetch spec from server
+    document.getElementById('btn-fetch').addEventListener('click', () => {
+      const url = document.getElementById('server-url').value;
+      const brand = document.getElementById('brand-select').value;
+
+      parent.postMessage({
+        pluginMessage: {
+          type: 'fetch-spec',
+          url: url,
+          brand: brand
+        }
+      }, '*');
+    });
+
+    // Parse JSON
+    document.getElementById('btn-parse').addEventListener('click', () => {
+      const json = document.getElementById('json-input').value;
+
+      if (!json.trim()) {
+        showStatus('Please paste JSON first', 'error');
+        return;
+      }
+
+      parent.postMessage({
+        pluginMessage: {
+          type: 'parse-json',
+          json: json
+        }
+      }, '*');
+    });
+
+    // Generate carousel
+    document.getElementById('btn-generate').addEventListener('click', () => {
+      if (!currentSpec) {
+        showStatus('No spec loaded', 'error');
+        return;
+      }
+
+      parent.postMessage({
+        pluginMessage: {
+          type: 'generate-carousel',
+          spec: currentSpec
+        }
+      }, '*');
+
+      progressSection.classList.remove('hidden');
+    });
+
+    // Cancel/Close
+    document.getElementById('btn-cancel').addEventListener('click', () => {
+      parent.postMessage({
+        pluginMessage: { type: 'cancel' }
+      }, '*');
+    });
+
+    // Get editor type on load
+    parent.postMessage({
+      pluginMessage: { type: 'get-editor-type' }
+    }, '*');
+
+    // Handle messages from plugin code
+    window.onmessage = (event) => {
+      const msg = event.data.pluginMessage;
+      if (!msg) return;
+
+      switch (msg.type) {
+        case 'editor-type':
+          editorBadge.textContent = msg.editorType === 'figjam' ? 'FigJam' : 'Design';
+          addLog(`Editor: ${msg.editorType}`);
+          break;
+
+        case 'spec-loaded':
+          currentSpec = msg.spec;
+          showSpecPreview(msg.spec);
+          showStatus('Spec loaded successfully!', 'success');
+          addLog(`Loaded spec: ${msg.spec.id}`);
+          break;
+
+        case 'loading':
+          showStatus(msg.message, 'info');
+          addLog(msg.message);
+          break;
+
+        case 'progress':
+          updateProgress(msg.current, msg.total, msg.message);
+          break;
+
+        case 'complete':
+          showStatus(msg.message, 'success');
+          addLog(`Complete: ${msg.message}`);
+          progressSection.classList.add('hidden');
+          break;
+
+        case 'error':
+          showStatus(msg.message, 'error');
+          addLog(msg.message, 'error');
+          progressSection.classList.add('hidden');
+          break;
+
+        case 'fetch-error':
+          showStatus(msg.message, 'error');
+          addLog(msg.message, 'error');
+          break;
+
+        case 'warning':
+          addLog(msg.message, 'warning');
+          break;
+
+        case 'log':
+          addLog(msg.message);
+          break;
+      }
+    };
+
+    // Helper functions
+    function showStatus(message, type = 'info') {
+      statusContainer.innerHTML = `<div class="status ${type}">${message}</div>`;
+    }
+
+    function showSpecPreview(spec) {
+      previewSection.classList.remove('hidden');
+      document.getElementById('preview-brand').textContent = spec.brand;
+      document.getElementById('preview-topic').textContent = spec.topic || '-';
+      document.getElementById('preview-slides').textContent = spec.slides?.length || 0;
+      document.getElementById('preview-goal').textContent = spec.goal || '-';
+    }
+
+    function updateProgress(current, total, message) {
+      const percent = (current / total) * 100;
+      document.getElementById('progress-fill').style.width = `${percent}%`;
+      document.getElementById('progress-text').textContent = message;
+    }
+
+    function addLog(message, type = '') {
+      const entry = document.createElement('div');
+      entry.className = `log-entry ${type}`;
+      entry.textContent = `[${new Date().toLocaleTimeString()}] ${message}`;
+      logContainer.appendChild(entry);
+      logContainer.scrollTop = logContainer.scrollHeight;
+
+      // Keep only last 50 entries
+      while (logContainer.children.length > 50) {
+        logContainer.removeChild(logContainer.firstChild);
+      }
+    }
+  </script>
+</body>
+</html>

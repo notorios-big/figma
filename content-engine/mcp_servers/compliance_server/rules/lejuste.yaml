@@ -1,0 +1,113 @@
+# Le Juste Compliance Rules
+# Perfumes / E-commerce
+
+# Prohibited phrases - exact matches
+prohibited_phrases:
+  - "te hará irresistible"
+  - "garantiza atracción"
+  - "el mejor perfume del mundo"
+  - "idéntico a"
+  - "copia de"
+  - "dupe exacto"
+  - "todos lo amarán"
+  - "100% natural"
+  - "hipoalergénico garantizado"
+  - "dura todo el día garantizado"
+  - "sin químicos"
+  - "cura"
+  - "trata"
+  - "previene"
+
+# Phrase alternatives
+phrase_alternatives:
+  "te hará irresistible": "te hará sentir seguro/a"
+  "garantiza atracción": "proyecta confianza"
+  "el mejor perfume": "una fragancia excepcional"
+  "idéntico a": "inspirado en"
+  "copia de": "inspirado en"
+  "todos lo amarán": "muchos lo han adorado"
+  "100% natural": "con ingredientes de origen natural"
+  "hipoalergénico garantizado": "formulado para pieles sensibles"
+  "dura todo el día": "larga duración"
+  "sin químicos": "formulación cuidada"
+
+# Prohibited patterns
+prohibited_patterns:
+  - pattern: "(idéntic|igual|mism)[ao]\\s+(que|a)\\s+[A-Z]"
+    description: "Comparación de igualdad con marcas"
+  - pattern: "(cur|trat|previen)[ae]\\s+(enfermedad|condición|problema)"
+    description: "Claims médicos/dermatológicos"
+  - pattern: "\\d+\\s*horas?\\s+(garantizad|asegurad)"
+    description: "Duración garantizada específica"
+  - pattern: "(todos?|nadie|siempre|nunca)\\s+(aman?|odian?|gustar?)"
+    description: "Generalizaciones universales sobre gustos"
+  - pattern: "libre\\s+de\\s+.*\\s+te\\s+(hace|hará|da)"
+    description: "Claims de salud por ausencia de ingredientes"
+
+# Pattern replacements
+pattern_replacements:
+  - pattern: "(\\d+)\\s*horas garantizadas"
+    replacement: "hasta \\1 horas de duración"
+  - pattern: "todos aman"
+    replacement: "muy popular entre"
+  - pattern: "idéntico a"
+    replacement: "inspirado en"
+
+# Prohibited claim types
+prohibited_claim_types:
+  - type: "health"
+    triggers:
+      - "libre de parabenos te hace"
+      - "sin alcohol es mejor para"
+      - "natural es más sano"
+      - "químicos dañinos"
+    suggestion: "Evitar vincular ingredientes con beneficios de salud. Solo describir características del producto."
+
+  - type: "dermatological"
+    triggers:
+      - "cura el acné"
+      - "trata la piel"
+      - "previene irritación"
+      - "hipoalergénico garantizado"
+    suggestion: "Usar 'formulado para pieles sensibles' sin garantías médicas."
+
+  - type: "attraction_guarantee"
+    triggers:
+      - "atraerás"
+      - "seducirás"
+      - "conquistarás"
+      - "enamorarás"
+    suggestion: "Enfocar en cómo te hace SENTIR, no en efectos sobre otros."
+
+  - type: "brand_comparison"
+    triggers:
+      - "mejor que Chanel"
+      - "supera a Dior"
+      - "igual a"
+      - "como el original"
+    suggestion: "Evitar comparaciones directas. Destacar valor propio de la fragancia."
+
+  - type: "universal_appeal"
+    triggers:
+      - "a todos les gusta"
+      - "universalmente amado"
+      - "gusta a cualquiera"
+    suggestion: "Usar 'muy popular' o 'favorito de muchos' en lugar de generalizaciones."
+
+# Tone violations - avoid alarmism
+tone_violations:
+  - "tu perfume te está haciendo daño"
+  - "ingredientes tóxicos"
+  - "veneno en tu piel"
+  - "peligro oculto"
+  - "te están engañando"
+  - "la verdad que ocultan"
+
+# Required disclosures
+required_disclosures:
+  - topic_triggers: ["duración", "horas", "proyección"]
+    disclosure: "La duración puede variar según tipo de piel y condiciones ambientales."
+  - topic_triggers: ["alergia", "sensible", "reacción"]
+    disclosure: "Recomendamos probar en una pequeña área antes del primer uso."
+  - topic_triggers: ["inspirado en", "similar a"]
+    disclosure: "Esta es una creación original de Le Juste, no un producto de la marca mencionada."
